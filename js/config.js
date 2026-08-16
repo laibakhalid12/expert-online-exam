@@ -5,7 +5,7 @@
 const CONFIG = {
 
     // Gemini API Key
-    apiKey: "AQ.Ab8RN6JdXsa1s2J6VOtNfAiyZqyqf8D1Ue1awyrdO5dWI37icg",
+    apiKey: "",
 
     // WhatsApp Number
     whatsapp: "13107802361",
