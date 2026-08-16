@@ -1,0 +1,1138 @@
+/*=========================================
+        PRICING PAGE CSS
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+}
+
+:root {
+
+        --primary: #ff7a00;
+        --secondary: #23272F;
+        --white: #ffffff;
+        --light: #f8f9fa;
+        --text: #666;
+
+}
+
+body {
+
+        background: #fff;
+        overflow-x: hidden;
+
+}
+
+/*=========================
+NAVBAR
+=========================*/
+
+.navbar {
+
+        background: rgba(5, 6, 7, 0.95);
+        backdrop-filter: blur(15px);
+        padding: 18px 0;
+        transition: .4s;
+
+}
+
+.navbar-brand img {
+
+        height: 70px;
+
+}
+
+.nav-link {
+
+        color: #fff !important;
+        font-weight: 500;
+        margin-left: 18px;
+        transition: .3s;
+
+}
+
+.nav-link:hover,
+.nav-link.active {
+
+        color: #ff7a00 !important;
+
+}
+
+/*=========================
+BUTTON
+=========================*/
+
+.btn-main {
+
+        background: linear-gradient(135deg, #ff7a00, #ff9800);
+        color: #fff;
+        padding: 14px 35px;
+        border: none;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: .35s;
+        box-shadow: 0 12px 30px rgba(255, 122, 0, .35);
+
+}
+
+.btn-main:hover {
+
+        transform: translateY(-5px);
+        color: #fff;
+
+}
+
+/*=========================
+HERO
+=========================*/
+
+.pricing-hero {
+
+        min-height: 100vh;
+
+        display: flex;
+
+        align-items: center;
+
+        padding-top: 90px;
+
+        background:
+                linear-gradient(rgba(9, 9, 10, 0.966),
+                        rgba(0, 0, 0, 0.979)),
+                url("../images/pricing-bg.jpg");
+
+        background-size: cover;
+
+        background-position: center;
+
+}
+
+.tag {
+
+        display: inline-block;
+
+        padding: 10px 22px;
+
+        background: rgba(255, 255, 255, .15);
+
+        border-radius: 40px;
+
+        color: #fff;
+
+        margin-bottom: 20px;
+
+}
+
+.pricing-hero h1 {
+
+        font-size: 60px;
+
+        font-weight: 800;
+
+        color: #fff;
+
+        line-height: 1.2;
+
+}
+
+.pricing-hero span {
+
+        color: #ff7a00;
+
+}
+
+.pricing-hero p {
+
+        font-size: 18px;
+
+        line-height: 1.8;
+
+        color: #eee;
+
+        margin: 25px 0;
+
+}
+
+.hero-img {
+
+        width: 470px;
+
+        animation: float 4s ease-in-out infinite;
+
+}
+
+@keyframes float {
+
+        0%,
+        100% {
+
+                transform: translateY(0);
+
+        }
+
+        50% {
+
+                transform: translateY(-18px);
+
+        }
+
+}
+
+/*=========================
+COMMON
+=========================*/
+
+.section-padding {
+
+        padding: 100px 0;
+
+}
+
+.section-tag {
+
+        display: inline-block;
+
+        padding: 8px 22px;
+
+        background: #fff3e8;
+
+        color: #ff7a00;
+
+        border-radius: 40px;
+
+        font-weight: 600;
+
+        margin-bottom: 15px;
+
+}
+
+section h2 {
+
+        font-size: 45px;
+
+        font-weight: 800;
+
+        color: #23272F;
+
+        margin-bottom: 15px;
+
+}
+
+section p {
+
+        color: #666;
+
+        line-height: 1.8;
+
+}
+
+/*=========================
+PRICING CARD
+=========================*/
+
+.price-card {
+
+        background: #fff;
+
+        padding: 45px 35px;
+
+        border-radius: 30px;
+
+        text-align: center;
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+
+        transition: .4s;
+
+        position: relative;
+
+        overflow: hidden;
+
+        height: 100%;
+
+}
+
+.price-card:hover {
+
+        transform: translateY(-15px);
+
+        box-shadow: 0 25px 50px rgba(255, 122, 0, .25);
+
+}
+
+.price-card h3 {
+
+        font-size: 30px;
+
+        font-weight: 700;
+
+        margin-bottom: 15px;
+
+}
+
+.price-card h1 {
+
+        font-size: 60px;
+
+        font-weight: 800;
+
+        color: #ff7a00;
+
+        margin-bottom: 15px;
+
+}
+
+.price-card ul {
+
+        list-style: none;
+
+        padding: 0;
+
+        margin: 30px 0;
+
+}
+
+.price-card ul li {
+
+        padding: 12px 0;
+
+        border-bottom: 1px solid #eee;
+
+}
+
+.price-card ul li i {
+
+        color: #ff7a00;
+
+        margin-right: 10px;
+
+}
+
+.popular {
+
+        border: 3px solid #ff7a00;
+
+        transform: scale(1.05);
+
+}
+
+.popular-tag {
+
+        position: absolute;
+
+        top: 18px;
+
+        right: -40px;
+
+        background: #ff7a00;
+
+        color: #fff;
+
+        padding: 8px 45px;
+
+        transform: rotate(45deg);
+
+        font-size: 14px;
+
+        font-weight: 600;
+
+}
+
+/*==========================
+        PRICING
+==========================*/
+
+.pricing{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:48px;
+    font-weight:700;
+    color:#111;
+}
+
+.section-title p{
+    color:#666;
+    margin-top:10px;
+    font-size:18px;
+}
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+}
+
+.price-card{
+
+    background:#fff;
+
+    border:2px solid #ececec;
+
+    border-radius:22px;
+
+    padding:45px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+.price-card:hover{
+
+    transform:translateY(-15px);
+
+    border-color:#ff7b00;
+
+    box-shadow:0 20px 45px rgba(255,123,0,.25);
+
+}
+
+.price-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(120deg,
+    transparent,
+    rgba(255,123,0,.18),
+    transparent);
+
+    transition:.7s;
+
+}
+
+.price-card:hover::before{
+
+    left:100%;
+
+}
+
+.icon{
+
+    width:95px;
+
+    height:95px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#fff4ea;
+
+    color:#ff7b00;
+
+    font-size:42px;
+
+    transition:.4s;
+
+}
+
+.price-card:hover .icon{
+
+    background:#ff7b00;
+
+    color:#fff;
+
+    transform:rotate(10deg) scale(1.1);
+
+}
+
+.price-card h3{
+
+    font-size:28px;
+
+    color:#111;
+
+    margin-bottom:18px;
+
+}
+
+.price{
+
+    font-size:36px;
+
+    color:#ff7b00;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.btn-main{
+
+    display:inline-block;
+
+    padding:14px 38px;
+
+    border-radius:40px;
+
+    border:2px solid #ff7b00;
+
+    text-decoration:none;
+
+    color:#fdfdfc;
+
+    font-weight:700;
+
+    transition:.4s;
+
+}
+
+.btn-main:hover{
+
+    background:#ff7b00;
+
+    color:#fff;
+
+    box-shadow:0 12px 30px rgba(255,123,0,.35);
+
+}
+
+/*=========================================
+        SPECIAL OFFER
+=========================================*/
+
+.offer-section {
+
+        padding: 100px 0;
+
+        background: linear-gradient(135deg, #ff7a00, #ff9800);
+
+}
+
+.offer-box {
+
+        background: #fff;
+
+        padding: 60px 40px;
+
+        border-radius: 30px;
+
+        box-shadow: 0 20px 45px rgba(0, 0, 0, .15);
+
+}
+
+.offer-box h2 {
+
+        font-size: 42px;
+
+        font-weight: 800;
+
+        color: #23272F;
+
+        margin-bottom: 20px;
+
+}
+
+.offer-box p {
+
+        font-size: 18px;
+
+        margin-bottom: 30px;
+
+}
+
+/*=========================================
+        FAQ
+=========================================*/
+
+.faq {
+
+        background: #fff;
+
+}
+
+.accordion-item {
+
+        border: none;
+
+        margin-bottom: 18px;
+
+        border-radius: 18px;
+
+        overflow: hidden;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+
+}
+
+.accordion-button {
+
+        padding: 20px;
+
+        font-weight: 600;
+
+        font-size: 17px;
+
+}
+
+.accordion-button:focus {
+
+        box-shadow: none;
+
+}
+
+.accordion-button:not(.collapsed) {
+
+        background: #ff7a00;
+
+        color: #fff;
+
+}
+
+.accordion-body {
+
+        padding: 20px;
+
+        line-height: 1.8;
+
+}
+
+/*=========================================
+        CTA
+=========================================*/
+
+.cta-section {
+
+        background: #23272F;
+
+        padding: 90px 0;
+
+        text-align: center;
+
+}
+
+.cta-section h2 {
+
+        color: #fff;
+
+        font-size: 46px;
+
+        font-weight: 800;
+
+        margin-bottom: 20px;
+
+}
+
+.cta-section p {
+
+        color: #ddd;
+
+        font-size: 18px;
+
+        margin-bottom: 35px;
+
+}
+
+/*=========================================
+        FOOTER
+=========================================*/
+
+footer {
+
+        background: #1d2027;
+
+        color: #fff;
+
+        padding: 80px 0 25px;
+
+}
+
+footer img {
+
+        margin-bottom: 20px;
+
+        max-width: 180px;
+
+}
+
+footer h4 {
+
+        font-size: 24px;
+
+        font-weight: 700;
+
+        margin-bottom: 20px;
+
+}
+
+footer p {
+
+        color: #bbb;
+
+        line-height: 1.8;
+
+}
+
+footer ul {
+
+        list-style: none;
+
+        padding: 0;
+
+}
+
+footer ul li {
+
+        margin-bottom: 12px;
+
+}
+
+footer ul li a {
+
+        text-decoration: none;
+
+        color: #bbb;
+
+        transition: .3s;
+
+}
+
+footer ul li a:hover {
+
+        color: #ff7a00;
+
+        padding-left: 10px;
+
+}
+
+footer hr {
+
+        border-color: #444;
+
+        margin: 40px 0 20px;
+
+}
+
+/*=========================================
+      FLOATING WHATSAPP
+=========================================*/
+
+.whatsapp {
+
+        position: fixed;
+
+        bottom: 25px;
+
+        right: 25px;
+
+        width: 65px;
+
+        height: 65px;
+
+        background: #25D366;
+
+        border-radius: 50%;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        font-size: 30px;
+
+        color: #fff;
+
+        text-decoration: none;
+
+        box-shadow: 0 15px 35px rgba(37, 211, 102, .35);
+
+        z-index: 999;
+
+        animation: pulse 2s infinite;
+
+}
+
+@keyframes pulse {
+
+        0% {
+
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, .5);
+
+        }
+
+        70% {
+
+                box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+
+        }
+
+        100% {
+
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+
+        }
+
+}
+
+/*=========================================
+      BACK TO TOP BUTTON
+=========================================*/
+
+.top-btn {
+
+        position: fixed;
+
+        right: 25px;
+
+        bottom: 105px;
+
+        width: 55px;
+
+        height: 55px;
+
+        border-radius: 50%;
+
+        background: #ff7a00;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        color: #fff;
+
+        font-size: 20px;
+
+        text-decoration: none;
+
+        transition: .3s;
+
+        z-index: 999;
+
+}
+
+.top-btn:hover {
+
+        background: #23272F;
+
+        transform: translateY(-5px);
+
+}
+
+/*=========================================
+      CUSTOM SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar {
+
+        width: 10px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+        background: #ff7a00;
+
+        border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-track {
+
+        background: #eee;
+
+}
+
+/*=========================================
+      RESPONSIVE
+=========================================*/
+
+@media(max-width:991px) {
+
+        .pricing-hero {
+
+                text-align: center;
+
+                padding-top: 120px;
+
+        }
+
+        .hero-img {
+
+                width: 320px;
+
+                margin-top: 40px;
+
+        }
+
+        .pricing-hero h1 {
+
+                font-size: 42px;
+
+        }
+
+        .popular {
+
+                transform: scale(1);
+
+        }
+
+}
+
+@media(max-width:768px) {
+
+        section h2 {
+
+                font-size: 34px;
+
+        }
+
+        .offer-box {
+
+                padding: 40px 25px;
+
+        }
+
+        .offer-box h2 {
+
+                font-size: 30px;
+
+        }
+
+        .table {
+
+                font-size: 14px;
+
+        }
+
+}
+
+@media(max-width:576px) {
+
+        .hero-img {
+
+                width: 250px;
+
+        }
+
+        .pricing-hero h1 {
+
+                font-size: 32px;
+
+        }
+
+        .btn-main {
+
+                padding: 12px 25px;
+
+                font-size: 15px;
+
+        }
+
+        .whatsapp {
+
+                width: 58px;
+
+                height: 58px;
+
+                font-size: 26px;
+
+        }
+
+        .top-btn {
+
+                width: 48px;
+
+                height: 48px;
+
+        }
+
+}
+
+/*=========================
+ FLOATING WHATSAPP
+=========================*/
+
+.floating-whatsapp {
+
+        position: fixed;
+
+        right: 25px;
+
+        bottom: 25px;
+
+        width: 65px;
+
+        height: 65px;
+
+        background: #25D366;
+
+        border-radius: 50%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        color: #fff;
+
+        font-size: 32px;
+
+        text-decoration: none;
+
+        z-index: 99999;
+
+        box-shadow: 0 12px 30px rgba(37, 211, 102, .45);
+
+        transition: .35s;
+
+        animation: whatsappPulse 2s infinite;
+
+}
+
+.floating-whatsapp:hover {
+
+        transform: scale(1.12);
+
+        background: #20c75a;
+
+        color: #fff;
+
+}
+
+@keyframes whatsappPulse {
+
+        0% {
+
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, .5);
+
+        }
+
+        70% {
+
+                box-shadow: 0 0 0 18px rgba(37, 211, 102, 0);
+
+        }
+
+        100% {
+
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+
+        }
+
+}
+@media(max-width:992px){
+
+.section-title h2{
+
+font-size:38px;
+
+}
+
+.price-card{
+
+padding:35px 25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.pricing{
+
+padding:70px 0;
+
+}
+
+.section-title h2{
+
+font-size:30px;
+
+}
+
+.section-title p{
+
+font-size:16px;
+
+}
+
+.pricing-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*==========================
+     FEATURED CARD
+==========================*/
+
+.price-card.featured{
+
+    border:2px solid #ff7b00;
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 50px rgba(255,123,0,.30);
+
+}
+
+.price-card.featured::after{
+
+    content:"MOST POPULAR";
+
+    position:absolute;
+
+    top:18px;
+
+    right:-45px;
+
+    background:#ff7b00;
+
+    color:#fff;
+
+    padding:8px 55px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    transform:rotate(45deg);
+
+    letter-spacing:1px;
+
+}
