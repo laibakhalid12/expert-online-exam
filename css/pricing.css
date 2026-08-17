@@ -1136,3 +1136,22 @@ grid-template-columns:1fr;
     letter-spacing:1px;
 
 }
+.icon{
+    width:90px;
+    height:90px;
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+    border-radius:50%;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.icon img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    display:block;
+}
